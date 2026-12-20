@@ -10,3 +10,4 @@ uses a waveshare screen multicolor for the display, cool!
 ||
 
 also kinda took inspiration from https://github.com/x1unix/Adafruit-MAX1704X-kicad
+and firmware color screen test from https://github.com/Plbernier/Pi-Reader, will make a proper one when the hardware comes
