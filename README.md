@@ -8,3 +8,5 @@ uses a waveshare screen multicolor for the display, cool!
 || <img width="992" height="587" alt="image" src="https://github.com/user-attachments/assets/828088a2-1294-4f4f-844d-ee17023c85a5" />
 
 ||
+
+also kinda took inspiration from https://github.com/x1unix/Adafruit-MAX1704X-kicad
