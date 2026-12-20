@@ -47,7 +47,7 @@
         "silk_text_italic": false,
         "silk_text_size_h": 1.0,
         "silk_text_size_v": 1.0,
-        "silk_text_thickness": 0.15,
+        "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
           "border_display_style": 2,
@@ -150,12 +150,12 @@
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
-        "min_text_height": 0.5,
+        "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.0,
+        "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.4,
+        "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -206,11 +206,7 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [
-        0.25,
-        0.5,
-        1.0
-      ],
+      "track_widths": [],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -237,16 +233,7 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [
-        {
-          "diameter": 0.8,
-          "drill": 0.4
-        },
-        {
-          "diameter": 1.0,
-          "drill": 0.6
-        }
-      ],
+      "via_dimensions": [],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -255,9 +242,8 @@
       "distpn": "",
       "internal_id": "",
       "mfg": "",
-      "mfr": "",
       "mpn": "",
-      "sch_revision": "2.0"
+      "sch_revision": ""
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -506,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "ereader.kicad_pro",
+    "filename": "Dlocker.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -524,44 +510,6 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
-        "tuning_profile": "",
-        "via_diameter": 0.8,
-        "via_drill": 0.4,
-        "wire_width": 6
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.3,
-        "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "Power",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.5,
-        "tuning_profile": "",
-        "via_diameter": 1.0,
-        "via_drill": 0.6,
-        "wire_width": 6
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.15,
-        "diff_pair_gap": 0.15,
-        "diff_pair_via_gap": 0.15,
-        "diff_pair_width": 0.15,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "SPI_HighSpeed",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
@@ -574,39 +522,15 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": [
-      {
-        "netclass": "Power",
-        "pattern": "VCC*"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "VBAT*"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "VBUS*"
-      },
-      {
-        "netclass": "SPI_HighSpeed",
-        "pattern": "SPI*"
-      },
-      {
-        "netclass": "SPI_HighSpeed",
-        "pattern": "EINK*"
-      }
-    ]
+    "netclass_patterns": []
   },
   "pcbnew": {
     "last_paths": {
-      "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "gerbers/",
-      "pos_files": "",
+      "plot": "",
       "specctra_dsn": "",
       "step": "",
-      "svg": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -617,15 +541,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "BOM.csv",
-    "bom_fmt_fields": [
-      "Reference",
-      "Value",
-      "Footprint",
-      "Datasheet",
-      "Description",
-      "MPN"
-    ],
+    "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -710,11 +626,6 @@
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
-    "default_bus_thickness": 12.0,
-    "default_junction_size": 40.0,
-    "default_line_thickness": 6.0,
-    "default_text_size": 50.0,
-    "default_wire_thickness": 6.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
       "dashed_lines_gap_length_ratio": 3.0,
@@ -737,100 +648,37 @@
       "pin_symbol_size": 25.0,
       "text_offset_ratio": 0.15
     },
-    "drawing_sheet_file": "",
-    "field_names": [],
-    "intersheets_ref_own_page": false,
-    "intersheets_ref_prefix": "",
-    "intersheets_ref_short": false,
-    "intersheets_ref_show": false,
-    "intersheets_ref_suffix": "",
     "legacy_lib_dir": "",
     "legacy_lib_list": [],
     "meta": {
       "version": 1
     },
-    "net_format_name": "",
-    "ngspice_settings": {
-      "busses_are_vectors": false,
-      "compatible_mode": false,
-      "fix_include_paths": true,
-      "fix_passive_vals": false,
-      "model_mode": 0,
-      "workbook_filename": ""
-    },
-    "operating_point_overlay_i_precision": 3,
-    "operating_point_overlay_i_range": "~A",
-    "operating_point_overlay_v_precision": 3,
-    "operating_point_overlay_v_range": "~V",
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
-    "spice_current_sheet_as_root": false,
-    "spice_external_command": "spice %l",
-    "spice_model_current_sheet_as_root": true,
-    "spice_save_all_currents": false,
-    "spice_save_all_dissipations": false,
-    "spice_save_all_voltages": false,
     "subpart_first_id": 65,
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "ereader.kicad_sch",
-        "name": "ereader",
-        "uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+        "filename": "Dlocker.kicad_sch",
+        "name": "Dlocker",
+        "uuid": "c3c64307-bdcf-48ca-854a-db1ca5ead251"
       }
     ],
-    "used_designators": "#PWR1-16,C1-3,D1-2,J1,J3-4,PS1,R1-9,R14,SW1-6,TH1,U1-2,U4",
+    "used_designators": "#PWR1-16,C1-3,D1,J1-4,R2-3,R6-9,SW1-6,TH1,U1-3",
     "variants": []
   },
   "sheets": [
     [
-      "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-      "ereader"
+      "c3c64307-bdcf-48ca-854a-db1ca5ead251",
+      "Dlocker"
     ]
   ],
-  "text_variables": {
-    "COMPANY": "Open Source E-Reader Project",
-    "DESIGN_REV": "1.0",
-    "PROJECT_NAME": "DIY E-Ink E-Reader",
-    "THERMAL_NOTE": "2oz Cu outer / 1oz inner - ENIG finish"
-  },
+  "text_variables": {},
   "tuning_profiles": {
     "meta": {
       "version": 0
     },
     "tuning_profiles_impedance_geometric": []
-  },
-  "variants": {
-    "default": {
-      "description": "Standard build - RPi Zero 2W + 5000mAh LiPo",
-      "overrides": {}
-    },
-    "low_power": {
-      "description": "Low-power variant - reduced charge current, smaller battery",
-      "overrides": {
-        "J5": {
-          "field_overrides": {
-            "Value": "LiPo_3.7V_3000mAh"
-          }
-        },
-        "U1": {
-          "field_overrides": {
-            "Value": "BQ25895 (1A limit)"
-          }
-        }
-      }
-    },
-    "rpi_zero_1w": {
-      "description": "Legacy variant using original Pi Zero W (slower WiFi, less RAM)",
-      "overrides": {
-        "J2": {
-          "field_overrides": {
-            "Description": "Raspberry Pi Zero W (original) GPIO header",
-            "Value": "RPi_Zero_W_40pin"
-          }
-        }
-      }
-    }
   }
 }
